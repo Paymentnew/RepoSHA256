@@ -1,0 +1,2 @@
+This is sample file 1.
+It was created by Revolte as a simple text example.
