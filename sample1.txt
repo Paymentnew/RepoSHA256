@@ -1,0 +1,2 @@
+This is sample file 1.
+It contains a few plain text lines for testing.
